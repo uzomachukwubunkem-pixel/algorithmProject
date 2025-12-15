@@ -1,0 +1,30 @@
+
+
+Begin
+    length := 0
+    words := 1          // start at 1 because the first word begins before the first space
+    vowels := 0
+
+    Read sentence character by character
+
+    WHILE (current_character != ".")
+        length := length + 1
+
+        IF current_character = " " THEN
+            words := words + 1
+        END_IF
+
+        IF current_character IN ["a","e","i","o","u","A","E","I","O","U"] THEN
+            vowels := vowels + 1
+        END_IF
+
+        Read next character
+    END_WHILE
+
+    // Count the final point as part of length
+    length := length + 1
+
+    Write("Length of sentence = ", length)
+    Write("Number of words = ", words)
+    Write("Number of vowels = ", vowels)
+End
